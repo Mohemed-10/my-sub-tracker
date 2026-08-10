@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌟 إضافة كود حركة النيون المشع بالخلفية */
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(1) translate(0px, 0px); opacity: 0.2; }
+  50% { transform: scale(1.1) translate(10px, -15px); opacity: 0.35; }
+}
+
+@keyframes floatGlow {
+  0%, 100% { transform: scale(1) translate(0px, 0px); opacity: 0.2; }
+  50% { transform: scale(1.15) translate(-15px, 20px); opacity: 0.35; }
+}
+
+.animate-neon-1 {
+  animation: pulseGlow 8s ease-in-out infinite;
+}
+
+.animate-neon-2 {
+  animation: floatGlow 10s ease-in-out infinite;
+}

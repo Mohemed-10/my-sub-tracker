@@ -1,0 +1,14 @@
+my-sub-tracker/
+├── .env.local
+├── package.json
+├── src/
+│   └── app/
+│       ├── layout.js
+│       ├── page.js
+│       ├── login/
+│       │   └── page.js
+│       └── dashboard/
+│           └── page.js
+└── src/
+    └── lib/
+        └── supabase.js
